@@ -3,6 +3,10 @@
 <title>Pemandu Malaysia: Bas, Lori &amp; 4x4</title>
 <meta name="claude:search" content="Permainan simulator pemanduan dunia terbuka 3D di Malaysia: bas, lori treler dan empat pacuan 4 roda (Defender 110 Camel Trophy, FJ40, Land Cruiser 79 dan 80). Tiga bandar utama bergaya Kuala Lumpur, Kuantan dan Pulau Pinang, lebuhraya bertol, flyover, bulatan, jambatan dan feri, kampung, hutan, paya, sungai dan tapak kemah. Menu utama, garaj pilih kenderaan dan warna, bunyi enjin, stereng putar dan pedal untuk telefon landskap.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0e1116">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-fullscreen"><meta name="apple-mobile-web-app-title" content="Pemandu">
+<link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
 <style>
 :root{color-scheme:dark;--bg:#0e1116;--fg:#fff;--ac:#f5b700}
 html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--fg);font:600 14px system-ui,sans-serif;touch-action:none;user-select:none;-webkit-user-select:none}
@@ -45,10 +49,10 @@ html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--
 <div class="ic hud" id="lo" style="--r:274px;display:none">4L</div><div class="ic hud" id="df" style="--r:318px;display:none"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></div>
 <div id="dlg"><div id="dt"></div><div><button id="dy">Ambil kerja</button><button id="dn">Tak jadi</button></div></div>
 <div class="scr" id="m_main"><h1>PEMANDU <span>MALAYSIA</span></h1><p>Bas, lori &amp; 4x4 di Kuala Lumpur, Kuantan dan Pulau Pinang. Lebuhraya bertol, jambatan, feri, kampung dan hutan.</p>
-<button class="mb" id="m_resume" style="display:none">Sambung</button><button class="mb" id="b_play">Main</button><button class="mb s" id="b_gar">Garaj &amp; warna kenderaan</button><button class="mb s" id="b_set">Tetapan</button><button class="mb s" id="b_how">Cara bermain</button><button class="mb s" id="b_cj" style="display:none">Batal kerja</button></div>
+<button class="mb" id="m_resume" style="display:none">Sambung</button><button class="mb" id="b_play">Main</button><button class="mb s" id="b_gar">Garaj &amp; warna kenderaan</button><button class="mb s" id="b_set">Tetapan</button><button class="mb s" id="b_how">Cara bermain</button><button class="mb s" id="b_inst" style="display:none">Pasang sebagai aplikasi</button><button class="mb s" id="b_cj" style="display:none">Batal kerja</button></div>
 <div class="scr" id="m_gar"><div id="vl"></div><div id="gp"><h1 id="vn" style="font-size:20px"></h1><p id="vd"></p><div class="row"><small>Warna badan</small><input type="color" id="cc"><button class="mb s" id="rc" style="width:auto;padding:6px 14px;font-size:12px">Asal</button></div><div id="sw"></div><div class="row"><button class="mb" id="g_go" style="width:auto">Mula</button><button class="mb s back" style="width:auto">Kembali</button></div></div></div>
 <div class="scr" id="m_set"><h1>Tetapan</h1><div class="set">Kelantangan <input type="range" id="s_vol" min="0" max="1" step=".05" value=".7"></div><div class="set"><input type="checkbox" id="s_eng" checked> Bunyi enjin</div><div class="set"><input type="checkbox" id="s_shd" checked> Bayang-bayang</div><div class="set"><input type="checkbox" id="s_aw" checked> Cuaca automatik</div><div class="set">Kualiti <select id="s_q"><option value="1">Rendah</option><option value="1.5" selected>Sederhana</option><option value="2">Tinggi</option></select></div><button class="mb s back">Kembali</button></div>
-<div class="scr" id="m_how"><h1>Cara bermain</h1><p>Putar stereng dengan jari. Pedal kanan: gas, brek (undur bila berhenti), brek tangan (P). Swipe skrin: orang pertama = tengok kiri/kanan, orang ketiga = pusing kamera. Ikon: kamera, hon, skrin penuh, lampu, cuaca, menu. 4x4: 4L = gear rendah, ikon bulatan = kunci diff.</p><p>Bas: berhenti di zon perhentian untuk ambil penumpang. Lori: berhenti di zon kilang untuk ambil kerja (treler hanya ada bila ada kerja). 4x4: redah hutan, paya dan sungai ke Tapak Kemah. Tol dan feri ada tambang.</p><button class="mb s back">Kembali</button></div>
+<div class="scr" id="m_how"><h1>Cara bermain</h1><p>Putar stereng dengan jari. Pedal kanan: gas, brek (undur bila berhenti), brek tangan (P). Swipe skrin: orang pertama = tengok kiri/kanan, orang ketiga = pusing kamera. Ikon: kamera, hon, skrin penuh, lampu, cuaca, menu. 4x4: 4L = gear rendah, ikon bulatan = kunci diff.</p><p>Bas: berhenti di zon perhentian untuk ambil penumpang. Lori: berhenti di zon kilang untuk ambil kerja (treler hanya ada bila ada kerja). 4x4: redah hutan, paya dan sungai ke Tapak Kemah. Tol dan feri ada tambang.</p><p>Pasang sebagai aplikasi: Android guna butang Pasang di menu utama; iPhone guna Share, lalu Add to Home Screen. Selepas lawatan pertama ia boleh dibuka tanpa internet jika fail sw.js dihoskan bersama.</p><button class="mb s back">Kembali</button></div>
 <div id="rot"><h2>↻</h2>Sila pusingkan telefon ke mod landskap</div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
@@ -76,7 +80,7 @@ function near(x,z){const o=[],a=Math.floor(x/CC),b=Math.floor(z/CC);for(let i=-1
 // world data
 const HW=1120,WS=2240,G=300,CS=WS/G,GW=G+1,WL=.2,TH=9,DS=4;
 const CT=[{n:'KL',x:-230,z:-130,r:200},{n:'PG',x:-985,z:-470,r:105},{n:'KT',x:810,z:160,r:130}],IS=[-985,-470],CAMP=[430,-300],OFC=[420,-480];
-const LKS=[[520,-330,45],[-350,-30,42]],SWP=[[450,-440,70],[-300,520,120]],ROCK=[[230,-170,70],[215,-260,60],[520,-520,60],[410,-560,50]],FDL=[[310,-430,22]];
+const LKS=[[520,-330,45],[-350,-30,42]],SWP=[[450,-440,70],[-300,520,120]],ROCK=[[230,-170,70],[215,-260,60],[520,-520,60],[410,-560,50]],FDL=[[308,-428,38]];
 const FER={x:-718,z:-420,y:2,on:1,dx:0,vx:0,st:0,t:0,fxM:-718,fxI:-847};
 function crSpline(P,res){const o=[],n=P.length;for(let i=0;i<n-1;i++){const p0=P[Math.max(i-1,0)],p1=P[i],p2=P[i+1],p3=P[Math.min(i+2,n-1)];for(let k=0;k<res;k++){const t=k/res,t2=t*t,t3=t2*t,f=q=>.5*(2*p1[q]+(-p0[q]+p2[q])*t+(2*p0[q]-5*p1[q]+4*p2[q]-p3[q])*t2+(-p0[q]+3*p1[q]-3*p2[q]+p3[q])*t3);o.push([f(0),f(1)])}}o.push(P[n-1]);return o}
 function resample(d,ds){const o=[d[0]];let acc=0,prev=d[0];for(let i=1;i<d.length;i++){let a=prev,b=d[i],seg=Math.hypot(b[0]-a[0],b[1]-a[1]);while(acc+seg>=ds){const t=(ds-acc)/seg;a=[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t];o.push(a);seg=Math.hypot(b[0]-a[0],b[1]-a[1]);acc=0}acc+=seg;prev=b}return o}
@@ -99,7 +103,7 @@ function Hc(x,z){let h=H0(x,z);h=lerp(h,-9,Math.max(sm(-650,-740,x),sm(930,1010,
  for(const R_ of RIVS){let d=1e9;for(const p of R_){const q=(p[0]-x)**2+(p[1]-z)**2;if(q<d)d=q}d=Math.sqrt(d);h=lerp(h,Math.min(h,7),1-sm(0,110,d));h=lerp(h,-3,1-sm(7,36,d))}
  for(const l of LKS){const d=Math.hypot(x-l[0],z-l[1])-l[2];h=lerp(h,Math.min(h,8),1-sm(0,90,d));h=lerp(h,-4,1-sm(0,34,d))}
  const sw=swampF(x,z);if(sw>0)h=lerp(h,.15+.5*(.5+.5*Math.sin(x*.07)*Math.cos(z*.08))+.25*Math.sin(x*.19+z*.13),sw);
- for(const f of FDL){const d=Math.hypot(x-f[0],z-f[1]);if(d<f[2]&&h<-.45)h=lerp(h,-.45,1-sm(f[2]*.45,f[2],d))}
+ for(const f of FDL){const d=Math.hypot(x-f[0],z-f[1]);if(d<f[2]&&h<-.25)h=lerp(h,-.25,1-sm(f[2]*.7,f[2],d))}
  return h}
 // roads
 const roads=[],RID={};
@@ -116,7 +120,7 @@ function seg(x0,z0,x1,z1,ln){let pc=[[x0,z0,x1,z1]];
  for(const b of RBS){const nx=[];for(const p of pc){const h=Math.abs(p[1]-p[3])<.1;
   if(h&&Math.abs(p[1]-b[1])<.1&&b[0]>Math.min(p[0],p[2])&&b[0]<Math.max(p[0],p[2])){const s=Math.sign(p[2]-p[0]);nx.push([p[0],p[1],b[0]-s*RBR,p[3]],[b[0]+s*RBR,p[1],p[2],p[3]])}
   else if(!h&&Math.abs(p[0]-b[0])<.1&&b[1]>Math.min(p[1],p[3])&&b[1]<Math.max(p[1],p[3])){const s=Math.sign(p[3]-p[1]);nx.push([p[0],p[1],p[2],b[1]-s*RBR],[p[0],b[1]+s*RBR,p[2],p[3]])}else nx.push(p)}pc=nx}
- pc.forEach(p=>addRoad({k:'city',ln,p:[[p[0],p[1]],[(p[0]+p[2])/2,(p[1]+p[3])/2],[p[2],p[3]]]}))}
+ pc.forEach(p=>addRoad({k:'city',ln,md:ln>1?2:0,p:[[p[0],p[1]],[(p[0]+p[2])/2,(p[1]+p[3])/2],[p[2],p[3]]]}))}
 function grid(cx,cz,sp,n,ext,lf){for(let i=-n;i<=n;i++){seg(cx+i*sp,cz-ext,cx+i*sp,cz+ext,lf(i));seg(cx-ext,cz+i*sp,cx+ext,cz+i*sp,lf(i))}}
 grid(-230,-130,80,2,190,i=>i%2==0?2:1);grid(810,160,65,2,130,i=>i==0?2:1);grid(-985,-470,50,1,90,i=>1);
 RBS.forEach((b,i)=>{const p=[];for(let a=0;a<=12;a++){const t=a/12*Math.PI*2;p.push([b[0]+RBR*Math.sin(t),b[1]-RBR*Math.cos(t)])}addRoad({id:'rb'+i,k:'rb',ln:1,loop:1,p})});
@@ -168,10 +172,12 @@ function rtex(r){const W_=128,m=r.w,half=m/2,px=v=>v/m*W_;return cvT(W_,64,x=>{x
 function rmatFor(r){const key=r.ln+'_'+r.md;if(RMC[key])return RMC[key];const m=new THREE.MeshLambertMaterial({map:rtex(r),polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2,side:THREE.DoubleSide});RMATS.push(m);return RMC[key]=m}
 const ttex=cvT(64,64,x=>{x.fillStyle='#8a6f4a';x.fillRect(0,0,64,64);for(let i=0;i<300;i++){x.fillStyle=`rgba(${rnd()<.5?60:200},${rnd()<.5?40:160},80,.12)`;x.fillRect(rnd()*64,rnd()*64,2,2)}x.fillStyle='rgba(40,28,16,.35)';x.fillRect(14,0,8,64);x.fillRect(42,0,8,64)});
 const tmat=new THREE.MeshLambertMaterial({map:ttex,vertexColors:true,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2,side:THREE.DoubleSide});
+function underRoad(r,x,z,cy){const a=Math.floor(x/RC),b=Math.floor(z/RC);for(let i=-1;i<=1;i++)for(let j=-1;j<=1;j++){const l=RH.get(rk(a+i,b+j));if(l)for(const v of l){const r2=roads[(v/10000)|0],k=v%10000;if(r2===r||r2.trail)continue;if(Math.abs(r2.Y[k]-cy)>2.5&&Math.hypot(r2.X[k]-x,r2.Z[k]-z)<r2.w/2+2.5)return true}}return false}
+function underElev(x,z,y){const a=Math.floor(x/RC),b=Math.floor(z/RC);for(let i=-1;i<=1;i++)for(let j=-1;j<=1;j++){const l=RH.get(rk(a+i,b+j));if(l)for(const v of l){const r2=roads[(v/10000)|0],k=v%10000;if(r2.trail)continue;if(r2.Y[k]-y>2.5&&Math.hypot(r2.X[k]-x,r2.Z[k]-z)<r2.w/2+3)return true}}return false}
 function bridgeSeg(r,k,tx,tz){const cx=(r.X[k]+r.X[k+1])/2,cz=(r.Z[k]+r.Z[k+1])/2,cy=(r.Y[k]+r.Y[k+1])/2,yw=Math.atan2(tx,tz),hw=r.w/2;
  const s=box(r.w+1.4,1.1,DS*2+.4,conc,cx,cy-.45,cz);s.rotation.y=yw;s.castShadow=true;
  [-1,1].forEach(sd=>{const px=cx-tz*sd*(hw+.3),pz=cz+tx*sd*(hw+.3),rl=box(.35,1.1,DS*2+.1,0xcfcfca,px,cy+.8,pz);rl.rotation.y=yw;addCirc(px-tx*2,pz-tz*2,.9);addCirc(px+tx*2,pz+tz*2,.9)});
- if(k%6==0)(r.w>20?[-1,1]:[0]).forEach(sd=>{const px=cx-tz*sd*(hw-2.5),pz=cz+tx*sd*(hw-2.5),h=cy-1.1-hfAt(px,pz);if(h>1){const p=cyl(.9,1,h,conc,px,hfAt(px,pz)+h/2,pz);p.castShadow=true;addCirc(px,pz,1.1)}})}
+ if(k%6==0)(r.w>20?[-1,1]:[0]).forEach(sd=>{const px=cx-tz*sd*(hw-2.5),pz=cz+tx*sd*(hw-2.5),h=cy-1.1-hfAt(px,pz);if(h>1&&!underRoad(r,px,pz,cy)){const p=cyl(.9,1,h,conc,px,hfAt(px,pz)+h/2,pz);p.castShadow=true;addCirc(px,pz,1.1)}})}
 roads.forEach(r=>{const n=r.n,pos=new Float32Array(n*6),uv=new Float32Array(n*4),nm=new Float32Array(n*6),cols=new Float32Array(n*6),idx=[],hw=r.w/2;
  for(let k=0;k<n;k++){const a=Math.max(k-1,0),b=Math.min(k+1,n-1);let tx=r.X[b]-r.X[a],tz=r.Z[b]-r.Z[a];const l=Math.hypot(tx,tz)||1;tx/=l;tz/=l;
   const ax=r.X[k]-tz*hw,az=r.Z[k]+tx*hw,bx=r.X[k]+tz*hw,bz=r.Z[k]-tx*hw,ya=r.trail?hfAt(ax,az)+.15:r.Y[k]+.18,yb=r.trail?hfAt(bx,bz)+.15:r.Y[k]+.18;
@@ -199,6 +205,13 @@ function mkToll(rid,x0,z0,fee){const r=RID[rid],p=near1(r,x0,z0);let bk=0,bd=1e9
  g.traverse(o=>{if(o.isMesh)o.castShadow=true});const t={r,x:a.x,z:a.z,arms,open:0,cool:0,fee:fee||5};TOLLS.push(t);r.lights.push({s:bk*DS,toll:1})}
 mkToll('nse',-655,-340,6);mkToll('lpt',330,75,5);mkToll('lpt',700,140,4);
 let tollOn=0;
+// median dividers (jersey barrier) on divided roads
+{const pts=[];roads.forEach(r=>{if(r.md<1.4||r.trail)return;for(let k=1;k<r.n-1;k++){const x=r.X[k],z=r.Z[k];if(RBS.some(b=>Math.hypot(x-b[0],z-b[1])<RBR+9)||TOLLS.some(t=>Math.hypot(x-t.x,z-t.z)<14))continue;
+  let skip=false;const a=Math.floor(x/RC),b=Math.floor(z/RC);for(let i=-1;i<=1&&!skip;i++)for(let j=-1;j<=1&&!skip;j++){const l=RH.get(rk(a+i,b+j));if(l)for(const v of l){const r2=roads[(v/10000)|0],k2=v%10000;if(r2===r||r2.trail)continue;if(Math.abs(r2.Y[k2]-r.Y[k])<2.5&&Math.hypot(r2.X[k2]-x,r2.Z[k2]-z)<r2.w/2+4){skip=true;break}}}
+  if(skip)continue;pts.push([x,r.Y[k],z,Math.atan2(r.X[k+1]-r.X[k-1],r.Z[k+1]-r.Z[k-1]),r.md]);addCirc(x,z,r.md/2+.3)}});
+ const m=new THREE.InstancedMesh(new THREE.BoxGeometry(1,.9,DS+.3),mat(0xc9c9c2),pts.length),m2=new THREE.InstancedMesh(new THREE.BoxGeometry(1,.12,DS+.3),mat(0xe8c93a),pts.length),o=new THREE.Object3D();
+ pts.forEach((p,i)=>{o.position.set(p[0],p[1]+.6,p[2]);o.rotation.set(0,p[3],0);o.scale.set(Math.max(.8,p[4]-.4),1,1);o.updateMatrix();m.setMatrixAt(i,o.matrix);o.position.y=p[1]+1.1;o.updateMatrix();m2.setMatrixAt(i,o.matrix)});
+ m.frustumCulled=m2.frustumCulled=false;m.castShadow=true;sc.add(m,m2)}
 function tollTick(dt){for(const t of TOLLS){let near=Math.hypot(T.x-t.x,T.z-t.z)<16;if(!near)for(const c of cars)if((c.px-t.x)**2+(c.pz-t.z)**2<225){near=true;break}
  t.open+=((near?1:0)-t.open)*Math.min(1,dt*4);t.arms.forEach(a=>a.rotation.z=t.open*1.35);
  if(Math.hypot(T.x-t.x,T.z-t.z)<6&&tm>t.cool){t.cool=tm+40;money-=t.fee;say('Tol RM'+t.fee,'#ffd24a',2)}}}
@@ -282,7 +295,7 @@ buildIndustrial();
 
 // street lamps
 const LHM=new THREE.MeshBasicMaterial({color:0x77735f}),LP=[];
-roads.forEach(r=>{if(r.trail)return;for(let k=3;k<r.n-3;k+=7){const x=r.X[k],z=r.Z[k];if(!(CT.some(c=>Math.hypot(x-c.x,z-c.z)<c.r+30)||VIL.some(v=>Math.hypot(x-v[1],z-v[2])<100)))continue;if(r.br[k]||JN.some(q=>Math.hypot(q.x-x,q.z-z)<15))continue;
+roads.forEach(r=>{if(r.trail)return;for(let k=3;k<r.n-3;k+=7){const x=r.X[k],z=r.Z[k];if(!(CT.some(c=>Math.hypot(x-c.x,z-c.z)<c.r+30)||VIL.some(v=>Math.hypot(x-v[1],z-v[2])<100)))continue;if(r.br[k]||JN.some(q=>Math.hypot(q.x-x,q.z-z)<15)||underElev(x,z,r.Y[k]))continue;
  const a=samp(r,k*DS),sd=(k/7|0)%2?1:-1,o=r.w/2+1.4;LP.push([x+a.tz*o*sd,r.Y[k],z-a.tx*o*sd,-sd*a.tz,sd*a.tx])}});
 {const n=LP.length,P=new THREE.InstancedMesh(new THREE.CylinderGeometry(.1,.14,6.4,6),mat(0x444444),n),A=new THREE.InstancedMesh(new THREE.BoxGeometry(1.8,.12,.12),mat(0x444444),n),H=new THREE.InstancedMesh(new THREE.SphereGeometry(.32,8,6),LHM,n),o=new THREE.Object3D();
  LP.forEach((l,i)=>{o.rotation.set(0,0,0);o.position.set(l[0],l[1]+3.2,l[2]);o.updateMatrix();P.setMatrixAt(i,o.matrix);
@@ -299,8 +312,8 @@ for(let i=0;i<16000&&TP[0].length+TP[1].length+TP[2].length<4200;i++){const x=R(
  if(cityD(x,z)<0&&rnd()<.75)continue;if(Math.hypot(x-CAMP[0],z-CAMP[1])<50||Math.hypot(x-FER.x,z-FER.z)<70)continue;
  if(placed.some(p=>Math.abs(p[0]-x)<p[2]+3&&Math.abs(p[1]-z)<p[3]+3))continue;
  const sw=swampF(x,z),r=rnd(),t=sw>.3?(r<.4?2:r<.8?3:0):h>22?(r<.7?1:0):h<4?(r<.6?2:3):(r<.5?0:r<.72?2:r<.88?3:1),s=R(.8,1.4);TP[t].push([x,z,s,h]);if(t<3)addCirc(x,z,.5*s)}
-roads.filter(r=>r.trail).forEach(r=>{for(let k=2;k<r.n-2;k+=2){if(rnd()>.5)continue;const a=samp(r,k*DS),s=R(.7,2.2)*(r.X[k]>0&&inRock(r.X[k],r.Z[k])?1.4:.8),o=(rnd()<.5?-1:1)*(2.75+.85*s+R(.7,7)),x=r.X[k]+a.tz*o,z=r.Z[k]-a.tx*o,h=hfAt(x,z);if(h<.6)continue;RK.push([x,z,s,h]);addCirc(x,z,.85*s)}});
-for(let i=0;i<900;i++){const r=ROCK[rnd()*ROCK.length|0],a=R(0,6.28),d=R(0,r[2]),x=r[0]+Math.cos(a)*d,z=r[1]+Math.sin(a)*d,nr=nearRoad(x,z);const s=R(.7,2.6);if(nr&&roads[nr.ri].trail&&nr.d<2.75+.85*s+.6)continue;const h=hfAt(x,z);if(h<.6)continue;RK.push([x,z,s,h]);addCirc(x,z,.85*s)}
+roads.filter(r=>r.trail).forEach(r=>{for(let k=2;k<r.n-2;k+=2){if(rnd()>.5)continue;const a=samp(r,k*DS),s=R(.7,2.2)*(r.X[k]>0&&inRock(r.X[k],r.Z[k])?1.4:.8),o=(rnd()<.5?-1:1)*(3.6+.85*s+R(1.5,7)),x=r.X[k]+a.tz*o,z=r.Z[k]-a.tx*o,h=hfAt(x,z);if(h<.6)continue;RK.push([x,z,s,h]);addCirc(x,z,.85*s)}});
+for(let i=0;i<900;i++){const r=ROCK[rnd()*ROCK.length|0],a=R(0,6.28),d=R(0,r[2]),x=r[0]+Math.cos(a)*d,z=r[1]+Math.sin(a)*d,nr=nearRoad(x,z);const s=R(.7,2.6);if(nr&&roads[nr.ri].trail&&nr.d<6+.85*s)continue;const h=hfAt(x,z);if(h<.6)continue;RK.push([x,z,s,h]);addCirc(x,z,.85*s)}
 function inst(geo,col,pts,yo,hsl){const m=new THREE.InstancedMesh(geo,new THREE.MeshLambertMaterial({color:hsl?0xffffff:col}),pts.length),o=new THREE.Object3D(),c=new THREE.Color();
  pts.forEach((p,i)=>{o.position.set(p[0],p[3]+yo*p[2],p[1]);o.scale.setScalar(p[2]);o.rotation.y=i;o.updateMatrix();m.setMatrixAt(i,o.matrix);if(hsl){c.setHSL(hsl[0]+R(-.03,.03),hsl[1],hsl[2]+R(-.06,.06));m.setColorAt(i,c)}});m.frustumCulled=false;m.castShadow=true;sc.add(m)}
 inst(new THREE.CylinderGeometry(.25,.35,4,6),0x6b4a2b,TP[0],2);inst(new THREE.IcosahedronGeometry(2.6,0),0,TP[0],5.6,[.3,.5,.35]);
@@ -427,10 +440,10 @@ function trlPose(dt){const g=trl.g,on=mode=='lor'&&trl.on;g.visible=on;if(!on)re
 const SURF=[{n:'Jalan raya',mu:1,crr:.012,r:.004},{n:'Tanah',mu:.78,crr:.045,r:.05},{n:'Kerikil',mu:.72,crr:.035,r:.04},{n:'Batu',mu:.95,crr:.06,r:.2},{n:'Lumpur',mu:.4,crr:.17,r:.09},{n:'Air',mu:.5,crr:.09,r:.03}];
 function surfAt(x,z,gi){if(gi.on)return 0;if(gi.y<WL-.02)return 5;const sw=swampF(x,z);if(sw>.3&&gi.y<1.4)return 4;if(inRock(x,z))return 3;if(gi.tr)return sw>.1?4:2;return 1}
 const Q={vx:0,vz:0,om:0,thr:0,brk:0,sy:0,svy:0,th:0,thv:0,ph:0,phv:0,G:[0,0,0,0],gp:[0,0,0,0],wx:[0,0,0,0],wz:[0,0,0,0],spin:[0,0,0,0],low:false,diff:false,drown:0,flip:0,sx:0,sz:0,syaw:0,sc:0,ws:0,del:0,vf:0,fxT:0,fyT:0,surf:0,dep:0,first:1,camp:0};
-const SP=[{n:'Defender 110 Camel Trophy',m:2150,wb:2.79,tr:1.52,wr:.41,len:4.7,w:1.8,P:80e3,Fm:6800,Fb:21000,cda:2.3,h:.95,dmax:.5,wade:1.4,eye:[.42,1.55,-.15],spot:-2.35,col:0xf0c000,rim:0xeeeeee},
-{n:'Toyota FJ40',m:1650,wb:2.31,tr:1.4,wr:.39,len:3.9,w:1.66,P:78e3,Fm:6000,Fb:16500,cda:1.9,h:.9,dmax:.6,wade:1.3,eye:[.38,1.5,.3],spot:-1.95,col:0xa8201c,rim:0x8a8a8a},
-{n:'Land Cruiser 79 Supertourer',m:2650,wb:3.18,tr:1.62,wr:.43,len:5.3,w:1.95,P:115e3,Fm:9000,Fb:26000,cda:2.6,h:1.05,dmax:.44,wade:1.5,eye:[.46,1.85,-.75],spot:-2.65,col:0xf3f1ea,rim:0x2b2b2b},
-{n:'Land Cruiser 80',m:2500,wb:2.85,tr:1.6,wr:.41,len:4.85,w:1.93,P:112e3,Fm:8500,Fb:24500,cda:2.5,h:1,dmax:.48,wade:1.4,eye:[.46,1.68,-.3],spot:-2.4,col:0x2f5d46,rim:0xb5b8bb}];
+const SP=[{n:'Defender 110 Camel Trophy',m:2150,wb:2.79,tr:1.52,wr:.41,len:4.7,w:1.8,P:80e3,Fm:6800,Fb:21000,cda:2.3,h:.95,dmax:.5,wade:1.4,eye:[.42,1.78,-.1],spot:-2.35,col:0xf0c000,rim:0xeeeeee},
+{n:'Toyota FJ40',m:1650,wb:2.31,tr:1.4,wr:.39,len:3.9,w:1.66,P:78e3,Fm:6000,Fb:16500,cda:1.9,h:.9,dmax:.6,wade:1.3,eye:[.38,1.72,.35],spot:-1.95,col:0xa8201c,rim:0x8a8a8a},
+{n:'Land Cruiser 79 Supertourer',m:2650,wb:3.18,tr:1.62,wr:.43,len:5.3,w:1.95,P:115e3,Fm:9000,Fb:26000,cda:2.6,h:1.05,dmax:.44,wade:1.5,eye:[.46,2.05,-.7],spot:-2.65,col:0xf3f1ea,rim:0x2b2b2b},
+{n:'Land Cruiser 80',m:2500,wb:2.85,tr:1.6,wr:.41,len:4.85,w:1.93,P:112e3,Fm:8500,Fb:24500,cda:2.5,h:1,dmax:.48,wade:1.4,eye:[.46,1.9,-.25],spot:-2.4,col:0x2f5d46,rim:0xb5b8bb}];
 const dm4={},DM=c=>dm4[c]||(dm4[c]=new THREE.MeshLambertMaterial({color:c,side:D2}));
 const mkSp4=(root,x,z)=>{const l=new THREE.SpotLight(0xfff2c0,0,85,.55,.5,1);l.position.set(x,1.1,z+.1);const t=new THREE.Object3D();t.position.set(x,.5,z-30);root.add(l,t);l.target=t;return l};
 function wheel4(sp){const g=new THREE.Group();g.visible=false;sc.add(g);const m=new THREE.Group();g.add(m);const tg=new THREE.CylinderGeometry(sp.wr,sp.wr,.3,18),rg=new THREE.CylinderGeometry(sp.wr*.6,sp.wr*.6,.32,10);tg.rotateZ(Math.PI/2);rg.rotateZ(Math.PI/2);
@@ -628,7 +641,7 @@ function audTick(dt,play){if(!AUD.ctx)return;const p=EP[curId]||EP.bus,v=Math.ab
  AUD.g.gain.setTargetAtTime(play&&AUD.on&&!stall?(thr>.05?.1+.06*AUD.rpm/p.max:.05+.02*AUD.rpm/p.max):0,t,.08);AUD.wg.gain.setTargetAtTime(play&&AUD.on?Math.min(.12,v*.0035)*(1+W.rain):0,t,.1)}
 // ===== INPUT / UI =====
 const K={gas:0,brake:0,left:0,right:0,hb:0},look={yaw:0,pitch:0};let fp=0,dr=null,lx0=0,ly0=0,lastTouch=0,GS='menu',curId='bus';
-const WMAX=1.9;let wAng=0,wp=null,wa0=0;const whl=$('whl');
+const WMAX=7.85;let wAng=0,wp=null,wa0=0;const whl=$('whl');
 const wang=e=>{const r=whl.getBoundingClientRect();return Math.atan2(e.clientY-(r.top+r.height/2),e.clientX-(r.left+r.width/2))};
 whl.addEventListener('pointerdown',e=>{e.preventDefault();wp=e.pointerId;wa0=wang(e);try{whl.setPointerCapture(e.pointerId)}catch(x){}});
 whl.addEventListener('pointermove',e=>{if(e.pointerId!==wp)return;const a=wang(e);let d=a-wa0;if(d>Math.PI)d-=2*Math.PI;if(d<-Math.PI)d+=2*Math.PI;wAng=cl(wAng+d,-WMAX,WMAX);wa0=a});
@@ -689,7 +702,7 @@ function regTick(){REG.forEach(r=>{r.g.visible=Math.hypot(cam.position.x-r.x,cam
 function menuUpdate(dt){tm+=dt;mAng+=dt*.35;const D=mode=='4x4'?8:mode=='lor'?17:20;if(mode=='4x4'){phys4(dt,0);pose4(dt)}else{AV.root.position.set(T.x,T.y,T.z);AV.root.rotation.set(0,T.yaw,0)}
  cam.position.set(T.x+Math.sin(mAng)*D,T.y+D*.3+1.5,T.z+Math.cos(mAng)*D);cam.lookAt(T.x,T.y+1.6,T.z);sky(dt);ferryTick(dt);if((fr++&15)==0){regTick();updLights()}audTick(dt,false)}
 function update(dt){if(GS!='play'){menuUpdate(dt);return}
- tm+=dt;imp=0;{const kb=(K.left?1:0)-(K.right?1:0);if(wp===null)wAng+=((kb?-kb*WMAX:0)-wAng)*Math.min(1,dt*6);whl.style.transform='rotate('+wAng+'rad)'}
+ tm+=dt;imp=0;{const kb=(K.left?1:0)-(K.right?1:0);if(wp===null)wAng+=((kb?-kb*WMAX*.75:0)-wAng)*Math.min(1,dt*(kb?3:7));whl.style.transform='rotate('+wAng+'rad)'}
  const xs=-wAng/WMAX,tgS=Math.sign(xs)*Math.abs(xs)**1.35,is4=mode=='4x4';let fX,fZ,gi={on:1};
  ferryTick(dt);{const g0=gInfo(T.x,T.z);if(g0.fer){T.x+=FER.dx;if(trl.on)trl.hx+=FER.dx;T.z=cl(T.z,FER.z-4.7,FER.z+4.7);if(FER.st==1||FER.st==3)T.x=cl(T.x,FER.x-16,FER.x+16);if(!ferOn){ferOn=1;money-=6;say('Tambang feri RM6','#ffd24a',2)}}else ferOn=0}
  if(is4){phys4(dt,tgS);collideStatic();pose4(dt);fX=-Math.sin(T.yaw);fZ=-Math.cos(T.yaw)}
@@ -707,7 +720,7 @@ function update(dt){if(GS!='play'){menuUpdate(dt);return}
   AV.root.position.set(T.x,T.y,T.z);AV.root.rotation.set(T.pt,T.yaw,0);AV.body.position.y=sp.y;AV.body.rotation.set(sp.p,0,sp.r);AV.piv.forEach(p=>p.rotation.y=T.st*.5);AV.wheels.forEach(w=>w.rotation.x-=T.v*dt/.55);AV.sw.rotation.z=wAng*.9}
  if(!dr&&performance.now()-lastTouch>2000){const k=Math.exp(-dt*2.5);look.yaw*=k;look.pitch*=k}
  AV.root.updateMatrixWorld(true);
- if(fp){eye.copy(AV.eye);AV.body.localToWorld(eye);cam.position.copy(eye);AV.body.getWorldQuaternion(q1);eu.set(look.pitch,look.yaw,0);q2.setFromEuler(eu);cam.quaternion.copy(q1).multiply(q2)}
+ if(fp){eye.copy(AV.eye);AV.body.localToWorld(eye);cam.position.copy(eye);if(is4){eu.set(Q.th*.5+look.pitch+.07,T.yaw+look.yaw,Q.ph*.4);cam.quaternion.setFromEuler(eu)}else{AV.body.getWorldQuaternion(q1);eu.set(look.pitch,look.yaw,0);q2.setFromEuler(eu);cam.quaternion.copy(q1).multiply(q2)}}
  else{const a=T.yaw+look.yaw,D=is4?9.5:(mode=='bus'?18:trl.on?27:21),H=is4?3.4:(mode=='bus'?7:9);cp.set(T.x+Math.sin(a)*D,T.y+Math.max(1.4,H-look.pitch*(is4?5:9)),T.z+Math.cos(a)*D);cam.position.lerp(cp,Math.min(1,dt*(is4?7:4)));
   const gy=hfAt(cam.position.x,cam.position.z)+1.3;if(cam.position.y<gy)cam.position.y=gy;cam.lookAt(T.x+fX*(is4?2.5:5),T.y+(is4?1.4:2.5),T.z+fZ*(is4?2.5:5))}
  if(shake>.01){cam.position.x+=(rnd()-.5)*shake*.5;cam.position.y+=(rnd()-.5)*shake*.5}
@@ -716,5 +729,17 @@ function update(dt){if(GS!='play'){menuUpdate(dt);return}
  $('sv').textContent=Math.round(Math.abs(T.v)*3.6);drawMM()}
 function loop(now){requestAnimationFrame(loop);const dt=Math.min((now-last)/1000,.05);last=now;update(dt);rd.render(sc,cam)}
 selVeh('bus');openMenu('m_main');cam.position.set(T.x+10,T.y+8,T.z+10);requestAnimationFrame(loop);
+
+// ===== PWA =====
+(function(){try{
+ const mk=(s,m)=>{const c=document.createElement('canvas');c.width=c.height=s;const x=c.getContext('2d');x.fillStyle='#0e1116';x.fillRect(0,0,s,s);const R_=s*(m?.26:.34),h=s/2;x.strokeStyle='#f5b700';x.lineWidth=s*.07;x.beginPath();x.arc(h,h,R_,0,7);x.stroke();x.lineWidth=s*.05;x.lineCap='round';x.beginPath();x.moveTo(h,h);x.lineTo(h-R_,h+R_*.35);x.moveTo(h,h);x.lineTo(h+R_,h+R_*.35);x.moveTo(h,h);x.lineTo(h,h+R_);x.stroke();x.fillStyle='#f5b700';x.beginPath();x.arc(h,h,s*.07,0,7);x.fill();return c.toDataURL('image/png')};
+ if(location.protocol=='http:'||location.protocol=='https:'){
+  fetch('manifest.webmanifest',{method:'HEAD'}).then(r=>{if(!r.ok)throw 0;if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}).catch(()=>{
+   const man={name:'Pemandu Malaysia',short_name:'Pemandu',start_url:location.href.split('#')[0],display:'fullscreen',orientation:'landscape',background_color:'#0e1116',theme_color:'#0e1116',icons:[{src:mk(192),sizes:'192x192',type:'image/png'},{src:mk(512),sizes:'512x512',type:'image/png'}]};
+   const l=document.querySelector('link[rel=manifest]');if(l)l.href=URL.createObjectURL(new Blob([JSON.stringify(man)],{type:'application/manifest+json'}));
+   const a=document.querySelector('link[rel=apple-touch-icon]');if(a)a.href=mk(180)})}
+ let dp=null;const bi=document.getElementById('b_inst');addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e;if(bi)bi.style.display='block'});
+ if(bi)bi.onclick=()=>{if(dp){dp.prompt();dp=null;bi.style.display='none'}};
+}catch(e){}})();
 
 </script></body></html>
